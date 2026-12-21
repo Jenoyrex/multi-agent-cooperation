@@ -348,7 +348,7 @@ multi-agent-cooperation/
 
 ## Team
 
-College group project by **P J Jenoy Rex**, **Amulya H N** and **M Sujatha**, guided by **Prof. Harshitha**.
+College group project by **P J Jenoy Rex**, **Amulya H N** and **M Sujatha**.
 GitHub: [@Jenoyrex](https://github.com/Jenoyrex), [@sujathaa-m](https://github.com/sujathaa-m),
 [@4mh24cd002-stack](https://github.com/4mh24cd002-stack). Contributions: [docs/team.md](docs/team.md).
 
